@@ -1,0 +1,119 @@
+{
+  "name": "Herambavignesh",
+  "username": "Heramba-vigneshkumar",
+  "role": "MERN Stack + PHP Developer",
+  "roles": [
+    "Full-Stack Developer",
+    "MERN Stack Developer",
+    "PHP Backend Developer",
+    "React Native Developer"
+  ],
+  "location": "India",
+  "college": "B.Sc. Computer Science · Dr. Zakir Husain College · Alagappa University",
+  "college_years": "2019 - 2022",
+  "learning": [
+    "React",
+    "Cloud Deployment",
+    "Python(Fundamentals)"
+  ],
+  "skills": [
+    "React",
+    "Node.js",
+    "Express",
+    "PHP",
+    "MongoDB",
+    "MySQL",
+    "React Native",
+    "JavaScript",
+    "TypeScript",
+    "REST APIs",
+    "Bootstrap",
+    "Tailwindcss",
+    "Next.js",
+    "Git"
+  ],
+  "email": "herambaofficial@gmail.com",
+  "linkedin": "https://linkedin.com/in/heramba",
+  "avatar_url": "https://avatars.githubusercontent.com/u/189696259?v=4",
+  "platforms": {
+    "leetcode": {
+      "handle": "",
+      "url": "",
+      "solved": null,
+      "rating": null
+    },
+    "codechef": {
+      "handle": "",
+      "url": "",
+      "solved": null,
+      "rating": null
+    },
+    "geeksforgeeks": {
+      "handle": "",
+      "url": "",
+      "solved": null,
+      "rating": null
+    },
+    "hackerrank": {
+      "handle": "",
+      "url": "",
+      "solved": null,
+      "rating": null
+    }
+  },
+  "projects": [
+    {
+      "name": "Dental Clinic Management",
+      "repo": "New-Dental",
+      "description": "Appointment booking, authentication and an admin workflow for a dental clinic.",
+      "language": "JavaScript",
+      "stack": [
+        "React",
+        "Node.js",
+        "MongoDB"
+      ],
+      "status": "PUBLIC",
+      "url": "https://github.com/Heramba-vigneshkumar/New-Dental"
+    },
+    {
+      "name": "Food Website",
+      "repo": "Food_web",
+      "description": "A responsive food website built with a focused HTML, CSS and JavaScript front end.",
+      "language": "HTML",
+      "stack": [
+        "HTML5",
+        "CSS",
+        "JavaScript"
+      ],
+      "status": "PUBLIC",
+      "url": "https://github.com/Heramba-vigneshkumar/Food_web"
+    },
+    {
+      "name": "React Application",
+      "repo": "React-Project · private",
+      "description": "A private React build focused on reusable components and clear application flows.",
+      "language": "JavaScript",
+      "stack": [
+        "React",
+        "JavaScript",
+        "CSS"
+      ],
+      "status": "PRIVATE",
+      "url": "https://github.com/Heramba-vigneshkumar/React-Project"
+    },
+    {
+      "name": "Business CRM & ERP",
+      "repo": "Internal case study",
+      "description": "A business operations platform spanning records, finance, messaging and team workflows.",
+      "language": "PHP",
+      "stack": [
+        "PHP",
+        "React",
+        "MySQL",
+        "Node.js"
+      ],
+      "status": "INTERNAL",
+      "url": "https://github.com/Heramba-vigneshkumar"
+    }
+  ]
+}
